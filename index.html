@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="music-player">
+
+        <div class="top-section">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f"
+            alt="Album Cover"
+            class="cover">
+
+            <h2 id="songTitle">Dream Music</h2>
+            <p id="artist">Frontend Beats</p>
+        </div>
+
+        <div class="progress-area">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="time">
+            <span>0:00</span>
+            <span>3:30</span>
+        </div>
+
+        <div class="controls">
+
+            <button class="control-btn">
+                <i class="fa-solid fa-backward"></i>
+            </button>
+
+            <button class="play-btn" id="playPauseBtn">
+                <i class="fa-solid fa-play"></i>
+            </button>
+
+            <button class="control-btn">
+                <i class="fa-solid fa-forward"></i>
+            </button>
+
+        </div>
+
+        <div class="volume-section">
+
+            <i class="fa-solid fa-volume-high"></i>
+
+            <input type="range" min="0" max="100" value="70">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
